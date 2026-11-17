@@ -76,6 +76,10 @@ if.app-name-regex-substring = 'camera'
 run = 'layout floating'
 
 [[on-window-detected]]
+if.app-name-regex-substring = 'photos'
+run = 'layout floating'
+
+[[on-window-detected]]
 if.app-name-regex-substring = 'mail'
 run = 'layout floating'
 
