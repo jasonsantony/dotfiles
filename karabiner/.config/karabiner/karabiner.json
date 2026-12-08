@@ -8,7 +8,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "<Ctrl+P / Ctrl+N / Ctrl+F / Ctrl+B> as arrow keys",
+                        "description": "<Ctrl-P / Ctrl-N / Ctrl-F / Ctrl-B> as arrow keys",
                         "manipulators": [
                             {
                                 "from": {
@@ -57,7 +57,7 @@
                         ]
                     },
                     {
-                        "description": "<Ctrl+W> as backward word delete",
+                        "description": "<Ctrl-W> as backward word delete",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -245,7 +245,7 @@
                         ]
                     },
                     {
-                        "description": "<Ctrl+Cmd+Delete> to lock",
+                        "description": "<Ctrl-Cmd-Delete> to lock",
                         "manipulators": [
                             {
                                 "from": {
@@ -263,7 +263,7 @@
                         ]
                     },
                     {
-                        "description": "Disable <Cmd+H>",
+                        "description": "Disable <Cmd-H>",
                         "manipulators": [
                             {
                                 "description": "",
@@ -274,6 +274,59 @@
                                         "optional": ["caps_lock"]
                                     }
                                 },
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "Map <Cmd-j/k> to next/previous tab in Zen Browser",
+                        "manipulators": [
+                            {
+                                "conditions": [
+                                    {
+                                        "bundle_identifiers": [
+                                            "^app\\.zen-browser\\.zen$"
+                                        ],
+                                        "type": "frontmost_application_if"
+                                    }
+                                ],
+                                "from": {
+                                    "key_code": "j",
+                                    "modifiers": {
+                                        "mandatory": ["command"],
+                                        "optional": ["any"]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "key_code": "down_arrow",
+                                        "modifiers": ["command", "option"]
+                                    }
+                                ],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "bundle_identifiers": [
+                                            "^app\\.zen-browser\\.zen$"
+                                        ],
+                                        "type": "frontmost_application_if"
+                                    }
+                                ],
+                                "from": {
+                                    "key_code": "k",
+                                    "modifiers": {
+                                        "mandatory": ["command"],
+                                        "optional": ["any"]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "key_code": "up_arrow",
+                                        "modifiers": ["command", "option"]
+                                    }
+                                ],
                                 "type": "basic"
                             }
                         ]
