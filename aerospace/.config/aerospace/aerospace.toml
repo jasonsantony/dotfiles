@@ -1,7 +1,7 @@
 # Config version for compatibility and deprecations
 # See: https://nikitabobko.github.io/AeroSpace/guide#config-version
 # Fallback value (if you omit the key): config-version = 1
-# config-version = 2
+config-version = 2
 
 after-startup-command = [
   # JankyBorders bootstrap
