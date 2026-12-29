@@ -1,7 +1,8 @@
 {
     "global": {
         "check_for_updates": false,
-        "enable_notification_window": false
+        "enable_notification_window": false,
+        "show_in_menu_bar": false
     },
     "profiles": [
         {
@@ -274,59 +275,6 @@
                                         "optional": ["caps_lock"]
                                     }
                                 },
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
-                        "description": "Map <Cmd-j/k> to next/previous tab in Zen Browser",
-                        "manipulators": [
-                            {
-                                "conditions": [
-                                    {
-                                        "bundle_identifiers": [
-                                            "^app\\.zen-browser\\.zen$"
-                                        ],
-                                        "type": "frontmost_application_if"
-                                    }
-                                ],
-                                "from": {
-                                    "key_code": "j",
-                                    "modifiers": {
-                                        "mandatory": ["command"],
-                                        "optional": ["any"]
-                                    }
-                                },
-                                "to": [
-                                    {
-                                        "key_code": "down_arrow",
-                                        "modifiers": ["command", "option"]
-                                    }
-                                ],
-                                "type": "basic"
-                            },
-                            {
-                                "conditions": [
-                                    {
-                                        "bundle_identifiers": [
-                                            "^app\\.zen-browser\\.zen$"
-                                        ],
-                                        "type": "frontmost_application_if"
-                                    }
-                                ],
-                                "from": {
-                                    "key_code": "k",
-                                    "modifiers": {
-                                        "mandatory": ["command"],
-                                        "optional": ["any"]
-                                    }
-                                },
-                                "to": [
-                                    {
-                                        "key_code": "up_arrow",
-                                        "modifiers": ["command", "option"]
-                                    }
-                                ],
                                 "type": "basic"
                             }
                         ]
